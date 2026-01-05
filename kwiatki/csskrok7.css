@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+#pojemnik{
+    width: 1325px;
+    height: fit-content;
+    margin: auto;
+    overflow: hidden;
+}
+
+
+#pojemnik header{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 86.3px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 200%;
+    color: white;
+    background-image: url(img/tlo-wzor.png);
+    clear: both;
+    text-transform: uppercase;
+}
+
+#pojemnik header h1{
+    font-weight: bold;
+    padding-top: 10px;
+    letter-spacing: 2px;
+}
+
+
+
+#pojemnik nav{
+    background-color: rgb(255, 255, 255);
+    float: left;
+    height: 80%;
+    width: 20%;
+    
+}
+
+#pojemnik nav li{
+    background-color: rgb(192, 190, 190);
+    border: 3px solid black;
+    border-style: outset;
+    text-align: center;
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 5%;
+}
+
+#pojemnik nav a{
+    margin:6px 0;
+    display: block;
+    text-transform: uppercase;
+}
+
+
+#pojemnik nav ul{
+    padding: 10% 0;
+}
+
+#pojemnik #content{
+    background-color: rgb(255, 255, 255);
+    float: right;
+    width: 80%;
+    height: 80%;
+    padding: 0 0 1% 1.5%;
+    border-left: 2px solid #D6ECAE;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#pojemnik #content ul{
+    list-style: square;
+    margin: 10px 60px;
+}
+
+#pojemnik #content li{
+    margin: 6px 0;
+}
+
+
+
+#pojemnik footer{
+    height: 10%;
+    clear: both;
+    border-top: 2px solid #294E56;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+
+
+p::first-letter{
+    font-size: 200%;
+}
+
+p::first-line{
+    text-decoration: underline;
+}
+
+p::before{
+    content:  "";
+}
+
+p{
+    text-indent: 40px;
+}
+
+h1::first-letter{
+    font-size: 150%;
+}
+
+p.kwiatki{
+    font-size: 0;
+    white-space: nowrap;
+    text-indent: 0;
+    margin: 5px 0;
+    font-weight: 900;
+    
+}
+
+p.kwiatki::first-line{
+    text-decoration: underline 1px #73AFB7;
+}
+
+.kwiatki::before{
+    content: "UWAGA !!!!R";
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.kwiatki::first-letter{
+    font-size: 160%;
+}
+
+.kwiatki::after{
+    content: "ÓŻANECZNIK ZŁOOCISTY";
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+.kwiatki::after, .kwiatki::before{
+    color: #73AFB7;
+}
+
+h2{
+    color: #999933;
+    font-size: 120%;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+h2:first-of-type{
+    margin: 20px 0;
+    font-size: 185%;
+    color: #14556B;
+    letter-spacing: 7px;
+}
+
